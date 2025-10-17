@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  bot:
+    build: .
+    image: p2p-btc-bot:latest
+    container_name: p2p-btc-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:/data/data.db
+    volumes:
+      - bot_data:/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  bot_data:
