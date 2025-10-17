@@ -1,0 +1,13 @@
+{
+  "ru": {
+    "request_received": "Ваш запрос на {amount} BTC принят. Ожидайте решения админа.",
+    "admin_approved": "Ваш запрос одобрен! Инструкции по оплате: {instructions}",
+    "admin_rejected": "Извините, ваш запрос отклонён. Причина: {reason}",
+    "payment_timeout": "Время на оплату истекло. Пожалуйста, создайте новый запрос.",
+    "payment_success": "🎉 Bitcoin получен! Hash: {tx_hash}. Спасибо за использование сервиса!"
+  },
+  "buttons": {
+    "user": ["I Paid", "Cancel"],
+    "admin": ["Accept", "Reject", "Sent", "Send in N minutes", "Cancel"]
+  }
+}
